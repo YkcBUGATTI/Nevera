@@ -1,0 +1,165 @@
+/* ==========================================================================
+   Rimac Nevera & Nevera R · Flagship Design Tokens
+   Dual Polarity: Adriatic Storm Slate (#060A0F / #0C131C)
+                × Sveta Nedelja Concrete Lab (#F4F7F9 / #FFFFFF / #EDF1F4)
+   Accents: Electric Storm Cyan & Nebula/Lightning Green
+   Typography: TT Supermolot Neue (Variable) + Inter + JetBrains Mono
+   ========================================================================== */
+
+@font-face {
+  font-family: 'TT Supermolot Neue';
+  src: url('../fonts/TT Supermolot Neue Var.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('../fonts/SpaceGrotesk-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('../fonts/SpaceGrotesk-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('../fonts/SpaceGrotesk-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter Web';
+  src: url('../fonts/Inter-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter Web';
+  src: url('../fonts/Inter-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter Web';
+  src: url('../fonts/Inter-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Web';
+  src: url('../fonts/JetBrainsMono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Web';
+  src: url('../fonts/JetBrainsMono-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Dark Polarity · Adriatic Storm Slate */
+  --bg-dark: #060A0F;
+  --bg-dark-elev: #0C131C;
+  --ink-light: #F2F6FA;
+  --ink-light-dim: rgba(242, 246, 250, 0.72);
+  --ink-light-muted: rgba(242, 246, 250, 0.46);
+  --line-dark: rgba(190, 222, 240, 0.14);
+  --line-dark-strong: rgba(190, 222, 240, 0.34);
+
+  /* Light Polarity · Sveta Nedelja Concrete Lab */
+  --bg-light: #F4F7F9;
+  --bg-pure: #FFFFFF;
+  --bg-concrete: #EDF1F4;
+  --ink-dark: #091017;
+  --ink-dark-dim: rgba(9, 16, 23, 0.72);
+  --ink-dark-muted: rgba(9, 16, 23, 0.48);
+  --line-light: rgba(9, 16, 23, 0.12);
+  --line-light-strong: rgba(9, 16, 23, 0.32);
+
+  /* Active Defaults (Dark) */
+  --bg: var(--bg-dark);
+  --bg-elev: var(--bg-dark-elev);
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+  --line: var(--line-dark);
+  --line-strong: var(--line-dark-strong);
+
+  /* Dual Rimac Accents */
+  --cyan-dark: #2CE2FF;
+  --green-dark: #3CE28C;
+  --cyan-light: #007699;
+  --green-light: #0E8548;
+  --cyan: var(--cyan-dark);
+  --green: var(--green-dark);
+
+  /* Typography */
+  --font-display: 'TT Supermolot Neue', 'Space Grotesk', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter Web', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Web', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --wrap-max: 1320px;
+  --gutter: clamp(20px, 4.8vw, 76px);
+  --header-h: 64px;
+  --section-pad: clamp(68px, 9svh, 128px);
+
+  /* Signature Rimac Chamfer Polygon */
+  --chamfer-sm: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+  --chamfer-md: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.surface-dark {
+  --bg: var(--bg-dark);
+  --bg-elev: var(--bg-dark-elev);
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+  --line: var(--line-dark);
+  --line-strong: var(--line-dark-strong);
+  --cyan: var(--cyan-dark);
+  --green: var(--green-dark);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.surface-light {
+  --bg: var(--bg-light);
+  --bg-elev: var(--bg-pure);
+  --ink: var(--ink-dark);
+  --ink-dim: var(--ink-dark-dim);
+  --ink-muted: var(--ink-dark-muted);
+  --line: var(--line-light);
+  --line-strong: var(--line-light-strong);
+  --cyan: var(--cyan-light);
+  --green: var(--green-light);
+  background: var(--bg);
+  color: var(--ink);
+}
